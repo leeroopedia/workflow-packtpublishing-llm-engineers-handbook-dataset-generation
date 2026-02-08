@@ -1,0 +1,39 @@
+# Dataset Generation Pipeline Configuration
+# This is the default configuration for instruction dataset generation.
+
+# Dataset type: "instruction" or "preference"
+dataset_type: "instruction"
+
+# Fraction of data to hold out for testing
+test_split_size: 0.1
+
+# Whether to push the final dataset to HuggingFace Hub
+push_to_huggingface: false
+
+# HuggingFace dataset repository ID (e.g., "username/dataset-name")
+dataset_id: null
+
+# Use mock LLM responses instead of calling OpenAI API (for testing)
+mock: false
+
+# OpenAI model to use for generation
+openai_model_id: "gpt-4o-mini"
+
+# Maximum token window for prompts (truncates if exceeded)
+openai_max_token_window: 10000
+
+# Temperature for generation
+openai_temperature: 0.7
+
+# Batch size for LLM API calls
+batch_size: 24
+
+# Document chunking parameters
+min_chunk_length: 1000
+max_chunk_length: 2000
+
+# Preference dataset filtering
+min_answer_length: 100
+
+# Train/test split random seed
+random_state: 42

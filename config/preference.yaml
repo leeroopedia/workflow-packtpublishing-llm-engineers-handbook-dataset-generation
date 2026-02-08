@@ -1,0 +1,6 @@
+# Configuration for preference dataset generation (DPO)
+dataset_type: "preference"
+test_split_size: 0.05
+push_to_huggingface: true
+dataset_id: "your-username/llmtwin-dpo"
+mock: false

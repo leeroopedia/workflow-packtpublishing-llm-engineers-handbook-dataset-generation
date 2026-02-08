@@ -1,0 +1,6 @@
+# Configuration for instruction dataset generation (SFT)
+dataset_type: "instruction"
+test_split_size: 0.1
+push_to_huggingface: true
+dataset_id: "your-username/llmtwin"
+mock: false
